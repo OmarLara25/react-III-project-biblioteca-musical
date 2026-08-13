@@ -1,0 +1,29 @@
+.song {
+    background-color: #ffffff;
+    border-left: 5px solid #222;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.song__title {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.song__artist,
+.song__album,
+.song__duration {
+    margin: 6px 0;
+}
+
+.song button {
+    margin-top: 10px;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    background-color: #222;
+    color: white;
+    cursor: pointer;
+}

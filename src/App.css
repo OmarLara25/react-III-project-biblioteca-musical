@@ -1,58 +1,6 @@
-App {
+.App {
     min-height: 100vh;
     padding: 50px 20px;
     background: #f1f3f6;
     font-family: Arial, sans-serif;
-}
-
-.header {
-    max-width: 850px;
-    margin: 0 auto 35px;
-    text-align: center;
-}
-
-.header h1 {
-    margin: 0 0 8px;
-    font-size: 36px;
-}
-
-.header p {
-    margin: 0;
-    color: #666;
-}
-
-.songs {
-    max-width: 850px;
-    margin: 0 auto;
-}
-
-.song {
-    margin-bottom: 18px;
-    padding: 22px 25px;
-    background: white;
-    border-radius: 12px;
-    border-left: 5px solid #222;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.song:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.12);
-}
-
-.song__title {
-    margin: 0 0 12px;
-    font-size: 22px;
-}
-
-.song__artist,
-.song__album,
-.song__duration {
-    margin: 7px 0;
-    color: #555;
-}
-
-.song__duration {
-    font-weight: bold;
 }
