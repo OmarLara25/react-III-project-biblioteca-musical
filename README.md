@@ -1,53 +1,38 @@
 # Biblioteca Musical
 
+Aplicación web desarrollada con React para consultar álbumes y artistas mediante la API de TheAudioDB.
+
 ## Descripción
 
-Biblioteca Musical es una aplicación web desarrollada con React como parte de una práctica del curso de Desarrollo FullStack de EBAC.
+Biblioteca Musical permite buscar álbumes de diferentes artistas, consultar información detallada y agregar resultados a una biblioteca personal.
 
-El proyecto representa una biblioteca musical donde se muestran diferentes canciones junto con información básica como título, artista, álbum y duración.
+## Funcionalidades
 
-En esta versión se refactorizaron los componentes para utilizar componentes funcionales y se incorporó el manejo dinámico del estado mediante React Hooks.
+- Búsqueda de álbumes por artista.
+- Consumo de la API de TheAudioDB.
+- Renderizado dinámico de resultados.
+- Indicador de carga durante las peticiones.
+- Manejo de errores y opción para reintentar.
+- Mensaje cuando no se encuentran resultados.
+- Visualización de detalles de un álbum.
+- Navegación mediante React Router.
+- Agregar álbumes a una biblioteca personal.
+- Prevención de registros duplicados en la biblioteca.
+- Componentes funcionales y Hooks de React.
+- Custom Hook `useFetch` para realizar peticiones HTTP.
 
 ## Tecnologías utilizadas
 
 - React
+- React Router DOM
 - JavaScript
-- JSX
 - CSS
-- Node.js
-- npm
+- TheAudioDB API
+- Create React App
 
-## Conceptos de React utilizados
+## Endpoints utilizados
 
-- Componentes funcionales
-- Props
-- useState
-- useEffect
-- Renderizado de listas con map()
-- Manejo de eventos
-- Comunicación entre componentes
+### Buscar álbumes
 
-## Estructura de componentes
-
-- Header: muestra el encabezado de la aplicación.
-- SearchResults: muestra la lista de canciones disponibles.
-- Song: representa la información de cada canción.
-- Library: muestra las canciones agregadas a la biblioteca del usuario.
-- App: administra el estado principal y coordina los componentes.
-
-## Funcionalidades
-
-- Mostrar el encabezado de la aplicación.
-- Mostrar una lista de canciones ficticias.
-- Mostrar título, artista, álbum y duración de cada canción.
-- Reutilizar el componente Song mediante props.
-- Agregar canciones a la biblioteca mediante un botón.
-- Evitar que una misma canción se agregue más de una vez.
-- Mostrar dinámicamente las canciones agregadas en "Mi biblioteca".
-- Utilizar useState para administrar el estado de la biblioteca.
-- Utilizar useEffect para detectar y mostrar en consola los cambios realizados en la biblioteca.
-- Aplicar estilos independientes para cada componente.
-
-## Autor
-
-Arie Omar Lara Gonzalez
+```text
+https://theaudiodb.com/api/v1/json/2/searchalbum.php?s=artist_name

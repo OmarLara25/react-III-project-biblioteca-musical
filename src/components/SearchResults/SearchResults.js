@@ -1,7 +1,6 @@
 import "./styles.css";
 import Song from "../Song/Song";
 
-
 function SearchResults({ songs, onAddToLibrary }) {
     return (
         <main className="songs">
